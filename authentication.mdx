@@ -1,0 +1,10 @@
+---
+title: "Authentication"
+---
+
+Send your API key in the `apikey` header with each request. Keep keys out of client-side code and public repositories.
+
+```bash
+curl "https://$ESL_API_HOST/v1/config/locations" \
+  -H "apikey: $ESL_API_KEY"
+```
